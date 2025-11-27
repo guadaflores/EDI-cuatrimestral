@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    <title>Sistema de solicitudes</title>
+    <link rel="stylesheet" href="solicitudes.css">
+</head>
+<body>
+    <header>
+    <div id="logo">
+      <img src="EDI-LEONN.png" id="foto">
+      <p>GESTIONA<br>ZAPATA</p>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Volver a inicio</a></li>
+        <li><a href="solicitudes.html">Sistema de soluciones</a></li>
+        <li><a href="gestion.html">Gestión de donaciones</a></li>
+        <li><a href="ayuda.html">Ayuda</a></li>
+        <li><a href="inisesion.html">Iniciar sesión</a></li>
+        <li><a href="nosotras.html">Nosotros</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+  
+    <h2>Propuestas y solicitudes de la comunidad</h2>
+    <div class="propuestas">
+      <div class="propuesta">
+        <div class="headerpost">
+          <p class="contador"><span>0</span> personas están a favor</p>
+          <div class="userinfo">
+            <img src="usuario.png" id="usu">
+            <p class="post-username">Nombre de Usuario 1</p>
+          </div>
+        </div>  
+        <div class="comentario">
+          <p>Computadoras para el area de informática</p>
+          <div class="acciones">
+            <button onclick="sumarVoto(this)">Estoy a favor</button>
+            <input type="text" class="comentario-input" placeholder="Dejá tu comentario...">
+            <button onclick="agregarComentario(this)">Comentar</button>
+          </div>
+          <div class="comment-list"></div>
+        </div>
+      </div>
+      <div class="propuesta">
+        <div class="headerpost">
+          <p class="contador"><span>0</span> personas están a favor</p>
+          <div class="userinfo">
+            <img src="usuario.png" id="usu">
+            <p class="post-username">Nombre de Usuario 2</p>
+          </div>
+        </div>  
+        <div class="comentario">  
+          <p>Aire acondicionado en las aulas</p>
+          <div class="acciones">
+            <button onclick="sumarVoto(this)">Estoy a favor</button>
+            <input type="text" class="comentario-input" placeholder="Dejá tu comentario...">
+            <button onclick="agregarComentario(this)">Comentar</button>
+          </div>
+          <div class="comment-list"></div>
+        </div>
+      </div>
+      <div class="propuesta">
+        <div class="headerpost">
+            <p class="contador"><span>0</span> personas están a favor</p>
+            <div class="userinfo">
+              <img src="usuario.png" id="usu">
+              <p class="post-username">Nombre de Usuario 3</p>
+            </div>
+        </div>  
+        <div class="comentario">  
+          <p>Nuevos microfonos</p>
+          <div class="acciones">
+            <button onclick="sumarVoto(this)">Estoy a favor</button>
+            <input type="text" class="comentario-input" placeholder="Dejá tu comentario...">
+            <button onclick="agregarComentario(this)">Comentar</button>
+          </div>
+          <div class="comment-list"></div>
+        </div>
+      </div>
+    </div>
+    <h3>No hay más comentarios, podés hacer una solicitud</h3>
+    <button class="botonmas" onclick="window.location.href='publicar.html'">+</button>
+  </main>
+  <footer>
+    © 2025 Gestiona Zapata - Escuela de Comercio Martin Zapata
+  </footer>
+  
+  <script src="main.js"></script>
+
+</body>
+</html>

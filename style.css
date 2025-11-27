@@ -1,1 +1,102 @@
-/* Add styles here */
+
+body {
+    font-family: sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+h1 {
+
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    background-color: #03ae53;
+    color: white;
+}
+
+#foto {
+   width: 45px;
+   height: 40px;
+}
+.logo {
+    font-size: 15px;
+    font-weight: bold;
+    padding-right: 150px;
+    text-align: left;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 20px;
+}
+
+nav li {
+    display: flex;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 13px;
+}
+
+main {
+    position: relative;
+    padding: 20px;
+    flex-grow: 1; /* Añadido para que el contenido principal crezca */
+}
+
+.bienvenida {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    text-align: right;
+}
+
+.bienvenida h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.bienvenida h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.bienvenida p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.bienvenida button {
+    background-color: #f5d648;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.bienvenida button:hover {
+    background-color: #03ae53;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #03ae53;
+    color: white;
+    font-size: 13px;
+}
